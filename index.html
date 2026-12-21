@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMarket — Organic Grocery Store HTML Template</title>
+  <meta name="description" content="EcoMarket — Awesome grocery store website template for organic fruits, fresh vegetables, seafood, dairy, bakery products and daily essentials.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700;900&family=Lobster+Two:ital,wght@0,700;1,700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <div class="top-bar__links">
+        <a href="about.html">About Us</a>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <a href="account.html">My Account</a>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <a href="wishlist.html">Wishlist</a>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <a href="order-tracking.html">Order Tracking</a>
+      </div>
+      <div class="top-bar__right">
+        <label for="lang-select" class="visually-hidden">Language</label>
+        <select id="lang-select" class="top-bar__lang" aria-label="Select Language">
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+        </select>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <span>Need Help? Call Us: <a href="tel:+1800900">+ 1800 900</a></span>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <a href="faq.html">Faq</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="header-main">
+    <div class="container header-main__inner">
+      <a href="index.html" class="brand-logo" aria-label="EcoMarket Home">
+        <span class="brand-logo__mark">Eco<span>Market</span></span>
+        <span class="brand-logo__tag">Organic Grocery Store</span>
+      </a>
+
+      <form class="header-search" role="search" aria-label="Product search">
+        <label for="header-cat" class="visually-hidden">Category</label>
+        <select id="header-cat" class="header-search__select">
+          <option value="all">All Categories</option>
+          <option value="fruits">Fruits &amp; Vegetable</option>
+          <option value="dairy">Dairy &amp; Eggs</option>
+          <option value="meat">Fresh Meat</option>
+          <option value="cookies">Biscuit &amp; Crackers</option>
+          <option value="bakery">Bakery Products</option>
+          <option value="seafood">Sea Food</option>
+        </select>
+        <label for="header-search-input" class="visually-hidden">Search for items</label>
+        <input id="header-search-input" type="search" class="header-search__input" placeholder="Search for items...">
+        <button type="submit" class="header-search__btn" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <div class="header-actions">
+        <a href="account.html" class="header-action">
+          <span class="header-action__icon"><i class="fa-regular fa-user" aria-hidden="true"></i></span>
+          <span class="header-action__label">Sign In Or Register</span>
+        </a>
+        <a href="wishlist.html" class="header-action">
+          <span class="header-action__icon">
+            <i class="fa-regular fa-heart" aria-hidden="true"></i>
+            <span class="header-action__badge" data-wish-count>0</span>
+          </span>
+          <span class="header-action__label">Wishlist</span>
+        </a>
+        <button type="button" class="header-action" data-open-cart>
+          <span class="header-action__icon">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            <span class="header-action__badge" data-cart-count>0</span>
+          </span>
+          <span class="header-action__label">Cart</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Navigation Bar -->
+  <nav class="header-nav" aria-label="Primary navigation">
+    <div class="container header-nav__inner">
+      <div class="browse-cats">
+        <button type="button" class="browse-cats__btn" aria-expanded="false" aria-controls="browse-cats-menu">
+          <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>
+          <span>Browse All Categories</span>
+          <i class="fa-solid fa-chevron-down" aria-hidden="true" style="font-size:10px;"></i>
+        </button>
+        <div id="browse-cats-menu" class="browse-cats__menu">
+          <a href="shop.html"><i class="fa-solid fa-apple-whole" aria-hidden="true"></i> Fruits &amp; Vegetable</a>
+          <a href="shop.html"><i class="fa-solid fa-cheese" aria-hidden="true"></i> Dairy &amp; Eggs</a>
+          <a href="shop.html"><i class="fa-solid fa-drumstick-bite" aria-hidden="true"></i> Fresh Meat</a>
+          <a href="shop.html"><i class="fa-solid fa-cookie-bite" aria-hidden="true"></i> Biscuit &amp; Crackers</a>
+          <a href="shop.html"><i class="fa-solid fa-baby" aria-hidden="true"></i> Baby &amp; Toddler</a>
+          <a href="shop.html"><i class="fa-solid fa-bread-slice" aria-hidden="true"></i> Bakery Products</a>
+          <a href="shop.html"><i class="fa-solid fa-fish" aria-hidden="true"></i> Sea Food</a>
+          <a href="shop.html"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i> Coffee &amp; Tea</a>
+        </div>
+      </div>
+
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="index.html" class="nav-link active" aria-current="page">Home <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+          <ul class="nav-dropdown">
+            <li><a href="index.html">Home Grocery Default</a></li>
+            <li><a href="index.html#popular-products">Popular Products</a></li>
+            <li><a href="index.html#best-deals">Best Deals of This Week!</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="about.html" class="nav-link">About</a>
+        </li>
+        <li class="nav-item">
+          <a href="shop.html" class="nav-link">Shop <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+          <ul class="nav-dropdown">
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="product-detail.html">Product Detail</a></li>
+            <li><a href="index.html#best-deals">Weekly Offers</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="wishlist.html">My Wishlist</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="pages.html" class="nav-link">Pages <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+          <ul class="nav-dropdown">
+            <li><a href="account.html">My Account</a></li>
+            <li><a href="cart.html">View Cart</a></li>
+            <li><a href="wishlist.html">My Wishlist</a></li>
+            <li><a href="order-tracking.html">Track My Order</a></li>
+            <li><a href="faq.html">Faq</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="blog.html" class="nav-link">Blog <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+          <ul class="nav-dropdown">
+            <li><a href="blog.html">Blog Grid</a></li>
+            <li><a href="blog.html#recipes">Healthy Recipes</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link">Contact</a>
+        </li>
+      </ul>
+
+      <div class="nav-hotline">
+        <div class="nav-hotline__icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></div>
+        <div>
+          <span class="nav-hotline__label">Call Us</span>
+          <a href="tel:+6801838288389" class="nav-hotline__number">+(680) 183 8288 389</a>
+        </div>
+      </div>
+
+      <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-drawer-close></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-label="Mobile navigation">
+      <div class="mobile-drawer__head">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-logo__mark" style="font-size:24px;">Eco<span>Market</span></span>
+          <span class="brand-logo__tag">Organic Grocery Store</span>
+        </a>
+        <button type="button" class="drawer-close" data-drawer-close aria-label="Close menu">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Mobile links">
+        <a href="index.html" class="active">Home <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="about.html">About <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="shop.html">Shop <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="pages.html">Pages <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="blog.html">Blog <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+        <a href="contact.html">Contact <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+      </nav>
+      <div class="mobile-drawer__meta">
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +(680) 183 8288 389</p>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> 25/2 Vokte Street Building Melborn City</p>
+        <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Mon-Fri 09:00-18:00 (except public holidays)</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Grid -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Main Hero Slider -->
+          <div class="hero-slider" role="region" aria-roledescription="carousel" aria-label="Featured grocery deals">
+            <article class="hero-slide is-active">
+              <img src="assets/images/hero-main.jpg" alt="Fresh organic salmon, vegetables, eggs, and juice in a kraft grocery bag" class="hero-slide__img">
+              <div class="hero-slide__overlay"></div>
+              <div class="hero-slide__content">
+                <h1 class="hero-slide__title">Don't miss amazing grocery deals.</h1>
+                <p class="hero-slide__text">Conveniently customize proactive web services for leveraged interfaces without</p>
+                <a href="shop.html" class="btn btn-primary">Shop Now</a>
+              </div>
+            </article>
+            <article class="hero-slide">
+              <img src="assets/images/about-farm.jpg" alt="Organic farm fresh vegetables harvest" class="hero-slide__img">
+              <div class="hero-slide__overlay"></div>
+              <div class="hero-slide__content">
+                <h2 class="hero-slide__title">Fresh Organic Vegetables Daily.</h2>
+                <p class="hero-slide__text">Conveniently customize proactive web services for leveraged interfaces without</p>
+                <a href="shop.html" class="btn btn-primary">Shop Now</a>
+              </div>
+            </article>
+            <article class="hero-slide">
+              <img src="assets/images/blog-1.jpg" alt="Local organic farmers market produce" class="hero-slide__img">
+              <div class="hero-slide__overlay"></div>
+              <div class="hero-slide__content">
+                <h2 class="hero-slide__title">Healthy Food Delivered Fast.</h2>
+                <p class="hero-slide__text">Conveniently customize proactive web services for leveraged interfaces without</p>
+                <a href="shop.html" class="btn btn-primary">Shop Now</a>
+              </div>
+            </article>
+            <div class="hero-dots" role="tablist" aria-label="Hero slides">
+              <button type="button" class="hero-dot is-active" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+              <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+              <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+            </div>
+          </div>
+
+          <!-- Middle Stacked Cards -->
+          <div class="hero-stack">
+            <article class="hero-mini-card hero-mini-card--green">
+              <img src="assets/images/hero-organic-top.jpg" alt="Fresh organic fruits and vegetables" class="hero-mini-card__img">
+              <div class="hero-mini-card__scrim" aria-hidden="true"></div>
+              <div class="hero-mini-card__content">
+                <h3>Organic Food</h3>
+                <p>Get Up To 15% Off</p>
+                <a href="shop.html" class="btn-link-green">Shop Now</a>
+              </div>
+            </article>
+            <article class="hero-mini-card hero-mini-card--cream">
+              <img src="assets/images/hero-seafood.jpg" alt="Fresh raw salmon and seafood" class="hero-mini-card__img">
+              <div class="hero-mini-card__scrim" aria-hidden="true"></div>
+              <div class="hero-mini-card__content">
+                <h3>Organic Food</h3>
+                <p>Get Up To 15% Off</p>
+                <a href="shop.html" class="btn-link-green">Shop Now</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Far Right Tall Mint Card -->
+          <article class="hero-tall-card">
+            <img src="assets/images/hero-basket.jpg" alt="Fresh organic fruits in a grocery basket" class="hero-tall-card__img">
+            <div class="hero-tall-card__scrim" aria-hidden="true"></div>
+            <div class="hero-tall-card__top">
+              <h3>Organic Fruits</h3>
+              <span class="hero-tall-card__save">Save 17%</span>
+            </div>
+            <div class="hero-tall-card__bottom">
+              <a href="shop.html" class="btn btn-primary">Shop Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Features & Featured Categories (with produce pattern bg) -->
+    <div class="bg-pattern">
+      <section class="trust-section reveal">
+        <div class="container">
+          <div class="trust-grid">
+            <div class="trust-card">
+              <div class="trust-card__icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></div>
+              <div>
+                <h3>Customer Services</h3>
+                <p>Fresh grocery delivered</p>
+              </div>
+            </div>
+            <div class="trust-card">
+              <div class="trust-card__icon"><i class="fa-solid fa-store" aria-hidden="true"></i></div>
+              <div>
+                <h3>Pickup Any Store</h3>
+                <p>Fresh grocery delivered</p>
+              </div>
+            </div>
+            <div class="trust-card">
+              <div class="trust-card__icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+              <div>
+                <h3>Secured Payment</h3>
+                <p>Fresh grocery delivered</p>
+              </div>
+            </div>
+            <div class="trust-card">
+              <div class="trust-card__icon"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i></div>
+              <div>
+                <h3>Free Returns</h3>
+                <p>Fresh grocery delivered</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Categories -->
+      <section class="section reveal">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Featured Categories</h2>
+            <div class="slider-controls">
+              <button type="button" class="slider-arrow" data-owl-target="#categories-carousel" data-owl-dir="prev" aria-label="Previous categories">
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="slider-arrow" data-owl-target="#categories-carousel" data-owl-dir="next" aria-label="Next categories">
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="categories-viewport">
+            <div id="categories-carousel" class="owl-carousel categories-owl">
+              <a href="shop.html" class="cat-card cat-bg-1">
+                <div class="cat-card__img-wrap"><img src="assets/images/cat-fruits.jpg" alt="Fruits &amp; Vegetable" loading="lazy"></div>
+                <h3>Fruits &amp; Vegetable</h3>
+              </a>
+              <a href="shop.html" class="cat-card cat-bg-2">
+                <div class="cat-card__img-wrap"><img src="assets/images/cat-dairy.jpg" alt="Dairy &amp; Eggs" loading="lazy"></div>
+                <h3>Dairy &amp; Eggs</h3>
+              </a>
+              <a href="shop.html" class="cat-card cat-bg-3">
+                <div class="cat-card__img-wrap"><img src="assets/images/cat-meat.jpg" alt="Fresh Meat" loading="lazy"></div>
+                <h3>Fresh Meat</h3>
+              </a>
+              <a href="shop.html" class="cat-card cat-bg-4">
+                <div class="cat-card__img-wrap"><img src="assets/images/cat-biscuit.jpg" alt="Biscuit &amp; Crackers" loading="lazy"></div>
+                <h3>Biscuit &amp; Crackers</h3>
+              </a>
+              <a href="shop.html" class="cat-card cat-bg-5">
+                <div class="cat-card__img-wrap"><img src="assets/images/cat-baby.jpg" alt="Baby &amp; Toddler" loading="lazy"></div>
+                <h3>Baby &amp; Toddler</h3>
+              </a>
+              <a href="shop.html" class="cat-card cat-bg-6">
+                <div class="cat-card__img-wrap"><img src="assets/images/cat-bakery.jpg" alt="Bakery Products" loading="lazy"></div>
+                <h3>Bakery Products</h3>
+              </a>
+              <a href="shop.html" class="cat-card cat-bg-7">
+                <div class="cat-card__img-wrap"><img src="assets/images/cat-seafood.jpg" alt="Sea Food" loading="lazy"></div>
+                <h3>Sea Food</h3>
+              </a>
+              <a href="shop.html" class="cat-card cat-bg-8">
+                <div class="cat-card__img-wrap"><img src="assets/images/cat-coffee.jpg" alt="Coffee &amp; Tea" loading="lazy"></div>
+                <h3>Coffee &amp; Tea</h3>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 3 Promo Banners -->
+    <section class="section reveal" style="padding-top:18px;">
+      <div class="container">
+        <div class="promo-trio">
+          <article class="promo-card promo-card--yellow">
+            <img src="assets/images/banner-pineapple.jpg" alt="Fresh pineapple chunks" class="promo-card__img" loading="lazy">
+            <div class="promo-card__scrim"></div>
+            <div class="promo-card__content">
+              <h3>Everyday Fresh &amp; Clean with Our Products.</h3>
+              <a href="shop.html" class="btn btn-primary btn-sm">Shop Now</a>
+            </div>
+          </article>
+          <article class="promo-card promo-card--aqua">
+            <img src="assets/images/banner-green-apple.jpg" alt="Fresh green apples" class="promo-card__img" loading="lazy">
+            <div class="promo-card__scrim"></div>
+            <div class="promo-card__content">
+              <h3>Everyday Fresh &amp; Clean Green Apple Products.</h3>
+              <a href="shop.html" class="btn btn-primary btn-sm">Shop Now</a>
+            </div>
+          </article>
+          <article class="promo-card promo-card--mint">
+            <img src="assets/images/hero-basket.jpg" alt="Organic fruits in grocery basket" class="promo-card__img" loading="lazy">
+            <div class="promo-card__scrim"></div>
+            <div class="promo-card__content">
+              <h3>Everyday Fresh &amp; Organic Fruits Products.</h3>
+              <a href="shop.html" class="btn btn-primary btn-sm">Shop Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Products -->
+    <section id="popular-products" class="section section--tint reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Popular Products</h2>
+          <div class="filter-tabs" data-filter-group="#popular-grid" role="group" aria-label="Filter popular products">
+            <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-tab" data-filter="dairy" aria-pressed="false">Milks &amp; Dairies</button>
+            <button type="button" class="filter-tab" data-filter="cookies" aria-pressed="false">Cookies &amp; Tea</button>
+            <button type="button" class="filter-tab" data-filter="meat" aria-pressed="false">Meat</button>
+            <button type="button" class="filter-tab" data-filter="vegetables" aria-pressed="false">Vegetables</button>
+            <button type="button" class="filter-tab" data-filter="fruits" aria-pressed="false">Fruits</button>
+          </div>
+        </div>
+
+        <div id="popular-grid" class="products-grid-5">
+          <!-- Row 1 -->
+          <article class="product-card" data-category="fruits">
+            <div class="product-card__media" style="background:var(--pastel-orange);">
+              <img src="assets/images/prod-orange.jpg" alt="Natural Organic Orange" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Natural Organic Orange" data-price="257.35" data-img="assets/images/prod-orange.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Natural Organic Orange" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Natural Organic Orange</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-soft" data-add-cart="Natural Organic Orange" data-price="257.35" data-img="assets/images/prod-orange.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="fruits">
+            <div class="product-card__media" style="background:var(--pastel-pink);">
+              <img src="assets/images/prod-strawberry.jpg" alt="Naturally Fresh Strawberry" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Naturally Fresh Strawberry" data-price="257.35" data-img="assets/images/prod-strawberry.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Naturally Fresh Strawberry" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Naturally Fresh Strawberry</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-soft" data-add-cart="Naturally Fresh Strawberry" data-price="257.35" data-img="assets/images/prod-strawberry.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card is-featured" data-category="fruits">
+            <div class="product-card__media" style="background:var(--pastel-peach);">
+              <img src="assets/images/prod-papaya.jpg" alt="Gorgeous Rubber Watch" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Gorgeous Rubber Watch" data-price="257.35" data-img="assets/images/prod-papaya.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Gorgeous Rubber Watch" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Gorgeous Rubber Watch</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-primary btn-sm" data-add-cart="Gorgeous Rubber Watch" data-price="257.35" data-img="assets/images/prod-papaya.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="vegetables">
+            <div class="product-card__media" style="background:var(--pastel-rose);">
+              <img src="assets/images/prod-tomato.jpg" alt="Natural Organic Tomato" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Natural Organic Tomato" data-price="257.35" data-img="assets/images/prod-tomato.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Natural Organic Tomato" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Natural Organic Tomato</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-soft" data-add-cart="Natural Organic Tomato" data-price="257.35" data-img="assets/images/prod-tomato.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="fruits">
+            <div class="product-card__media" style="background:var(--pastel-lime);">
+              <img src="assets/images/prod-watermelon.jpg" alt="Naturally Water Lemon" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Naturally Water Lemon" data-price="257.35" data-img="assets/images/prod-watermelon.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Naturally Water Lemon" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Naturally Water Lemon</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-soft" data-add-cart="Naturally Water Lemon" data-price="257.35" data-img="assets/images/prod-watermelon.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <!-- Row 2 -->
+          <article class="product-card" data-category="vegetables">
+            <div class="product-card__media" style="background:var(--pastel-green);">
+              <img src="assets/images/prod-lettuce.jpg" alt="Gorgeous Rubber Watch" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Gorgeous Rubber Watch Lettuce" data-price="257.35" data-img="assets/images/prod-lettuce.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Gorgeous Rubber Watch Lettuce" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Gorgeous Rubber Watch</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-soft" data-add-cart="Gorgeous Rubber Watch" data-price="257.35" data-img="assets/images/prod-lettuce.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cookies">
+            <div class="product-card__media" style="background:var(--pastel-amber);">
+              <img src="assets/images/prod-biscuit.jpg" alt="Bourne Biscuit" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Bourne Biscuit" data-price="257.35" data-img="assets/images/prod-biscuit.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Bourne Biscuit" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Bourne Biscuit</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-soft" data-add-cart="Bourne Biscuit" data-price="257.35" data-img="assets/images/prod-biscuit.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="dairy">
+            <div class="product-card__media" style="background:var(--pastel-sand);">
+              <img src="assets/images/prod-dairy.jpg" alt="Natural Milk &amp; Cheese" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Natural Milk &amp; Cheese" data-price="257.35" data-img="assets/images/prod-dairy.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Natural Milk &amp; Cheese" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Natural Milk &amp; Cheese</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-soft" data-add-cart="Natural Milk &amp; Cheese" data-price="257.35" data-img="assets/images/prod-dairy.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="dairy">
+            <div class="product-card__media" style="background:var(--pastel-sky);">
+              <img src="assets/images/prod-baby-milk.jpg" alt="Baby Milk Powder" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Baby Milk Powder" data-price="257.35" data-img="assets/images/prod-baby-milk.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Baby Milk Powder" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Baby Milk Powder</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-soft" data-add-cart="Baby Milk Powder" data-price="257.35" data-img="assets/images/prod-baby-milk.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cookies meat">
+            <div class="product-card__media" style="background:var(--pastel-cream);">
+              <img src="assets/images/prod-bakery.jpg" alt="Healthy Bakery Biscuit" loading="lazy">
+              <div class="product-card__quick-actions">
+                <button type="button" class="icon-action-btn" data-quickview="Healthy Bakery Biscuit" data-price="257.35" data-img="assets/images/prod-bakery.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                <button type="button" class="icon-action-btn" data-wishlist="Healthy Bakery Biscuit" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                <button type="button" class="icon-action-btn" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+              </div>
+            </div>
+            <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+            <h3 class="product-card__title"><a href="shop.html">Healthy Bakery Biscuit</a></h3>
+            <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+            <div class="product-card__footer">
+              <button type="button" class="btn btn-soft" data-add-cart="Healthy Bakery Biscuit" data-price="257.35" data-img="assets/images/prod-bakery.jpg">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Deals of This Week! -->
+    <section id="best-deals" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Best Deals of This Week!</h2>
+          <div class="slider-controls">
+            <button type="button" class="slider-arrow" data-owl-target="#deals-carousel" data-owl-dir="prev" aria-label="Previous deal"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+            <button type="button" class="slider-arrow" data-owl-target="#deals-carousel" data-owl-dir="next" aria-label="Next deal"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div id="deals-carousel" class="owl-carousel deals-owl">
+          <article class="deal-card">
+            <div class="deal-card__media" style="background:var(--pastel-mint);">
+              <img src="assets/images/hero-basket.jpg" alt="Encore Seafoods Stuffed Alaskan Salmon" loading="lazy">
+            </div>
+            <div>
+              <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+              <h3 class="deal-card__title">Encore Seafoods Stuffed Alaskan Salmon</h3>
+              <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+              <div class="countdown" data-countdown>
+                <div class="countdown__item"><span class="countdown__num" data-days>10</span><span class="countdown__label">days</span></div>
+                <div class="countdown__item"><span class="countdown__num" data-hours>24</span><span class="countdown__label">hours</span></div>
+                <div class="countdown__item"><span class="countdown__num" data-mins>60</span><span class="countdown__label">mins</span></div>
+                <div class="countdown__item"><span class="countdown__num" data-secs>33</span><span class="countdown__label">secs</span></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-add-cart="Encore Seafoods Stuffed Alaskan Salmon" data-price="257.35" data-img="assets/images/hero-basket.jpg">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="deal-card">
+            <div class="deal-card__media" style="background:var(--color-yellow-bg);">
+              <img src="assets/images/prod-pineapple.jpg" alt="Seeds of Change Organic Quinoa, Brown, &amp; Red." loading="lazy">
+            </div>
+            <div>
+              <div class="product-rating" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+              <h3 class="deal-card__title">Seeds of Change Organic Quinoa, Brown, &amp; Red.</h3>
+              <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+              <div class="countdown" data-countdown>
+                <div class="countdown__item"><span class="countdown__num" data-days>10</span><span class="countdown__label">days</span></div>
+                <div class="countdown__item"><span class="countdown__num" data-hours>24</span><span class="countdown__label">hours</span></div>
+                <div class="countdown__item"><span class="countdown__num" data-mins>60</span><span class="countdown__label">mins</span></div>
+                <div class="countdown__item"><span class="countdown__num" data-secs>33</span><span class="countdown__label">secs</span></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-add-cart="Seeds of Change Organic Quinoa, Brown, &amp; Red." data-price="257.35" data-img="assets/images/prod-pineapple.jpg">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Product -->
+    <section class="section section--tint reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Feature Product</h2>
+          <div class="filter-tabs" data-filter-group="#feature-grid" role="group" aria-label="Filter feature products">
+            <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-tab" data-filter="dairy" aria-pressed="false">Milks &amp; Dairies</button>
+            <button type="button" class="filter-tab" data-filter="cookies" aria-pressed="false">Cookies &amp; Tea</button>
+            <button type="button" class="filter-tab" data-filter="meat" aria-pressed="false">Meat</button>
+            <button type="button" class="filter-tab" data-filter="vegetables" aria-pressed="false">Vegetables</button>
+            <button type="button" class="filter-tab" data-filter="fruits" aria-pressed="false">Fruits</button>
+          </div>
+        </div>
+
+        <div class="feature-layout">
+          <a href="shop.html" class="tall-banner" style="padding:0;display:block;" aria-label="Fresh Juice. 100% Organic — Shop Now">
+            <img src="assets/images/banner-fresh-juice.jpg" alt="Fresh Juice. 100% Organic — Shop Now" class="tall-banner__img" style="object-fit:cover;object-position:center top;" loading="lazy">
+          </a>
+
+          <div id="feature-grid" class="products-grid-3">
+            <article class="product-card" data-category="fruits">
+              <div class="product-card__media" style="background:var(--pastel-mint);">
+                <img src="assets/images/prod-blackberry.jpg" alt="Gorgeous Rubber Watch stuffed Alaskan Salmon" loading="lazy">
+              </div>
+              <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+              <h3 class="product-card__title"><a href="shop.html">Gorgeous Rubber Watch stuffed Alaskan Salmon</a></h3>
+              <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+              <div class="product-card__footer">
+                <button type="button" class="btn btn-soft" data-add-cart="Gorgeous Rubber Watch stuffed Alaskan Salmon" data-price="257.35" data-img="assets/images/prod-blackberry.jpg">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="product-card is-featured" data-category="vegetables">
+              <div class="product-card__media" style="background:var(--pastel-green);">
+                <img src="assets/images/prod-lettuce.jpg" alt="Encore seafood Stuffed Lotus Alaskan Salmon" loading="lazy">
+              </div>
+              <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+              <h3 class="product-card__title"><a href="shop.html">Encore seafood Stuffed Lotus Alaskan Salmon</a></h3>
+              <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+              <div class="product-card__footer">
+                <button type="button" class="btn btn-primary btn-sm" data-add-cart="Encore seafood Stuffed Lotus Alaskan Salmon" data-price="257.35" data-img="assets/images/prod-lettuce.jpg">Add to Cart</button>
+                <div class="product-inline-icons">
+                  <button type="button" class="icon-action-btn icon-action-btn--square" aria-label="Compare"><i class="fa-solid fa-code-compare"></i></button>
+                  <button type="button" class="icon-action-btn icon-action-btn--square" data-quickview="Encore seafood Stuffed Lotus Alaskan Salmon" data-price="257.35" data-img="assets/images/prod-lettuce.jpg" aria-label="Quick view"><i class="fa-regular fa-eye"></i></button>
+                  <button type="button" class="icon-action-btn icon-action-btn--square" data-wishlist="Encore seafood Stuffed Lotus Alaskan Salmon" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="fruits">
+              <div class="product-card__media" style="background:var(--pastel-lime);">
+                <img src="assets/images/prod-lime.jpg" alt="Gorgeous Rubber Watch stuffed Alaskan Salmon" loading="lazy">
+              </div>
+              <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+              <h3 class="product-card__title"><a href="shop.html">Gorgeous Rubber Watch stuffed Alaskan Salmon</a></h3>
+              <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+              <div class="product-card__footer">
+                <button type="button" class="btn btn-soft" data-add-cart="Fresh Organic Lime" data-price="257.35" data-img="assets/images/prod-lime.jpg">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="fruits">
+              <div class="product-card__media" style="background:var(--pastel-aqua);">
+                <img src="assets/images/prod-green-apple.jpg" alt="Gorgeous Rubber Watch stuffed Alaskan Salmon" loading="lazy">
+              </div>
+              <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+              <h3 class="product-card__title"><a href="shop.html">Gorgeous Rubber Watch stuffed Alaskan Salmon</a></h3>
+              <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+              <div class="product-card__footer">
+                <button type="button" class="btn btn-soft" data-add-cart="Fresh Green Apple Pack" data-price="257.35" data-img="assets/images/prod-green-apple.jpg">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="fruits cookies">
+              <div class="product-card__media" style="background:var(--pastel-lime);">
+                <img src="assets/images/prod-fruit-box.jpg" alt="Gorgeous Rubber Watch stuffed Alaskan Salmon" loading="lazy">
+              </div>
+              <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+              <h3 class="product-card__title"><a href="shop.html">Gorgeous Rubber Watch stuffed Alaskan Salmon</a></h3>
+              <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+              <div class="product-card__footer">
+                <button type="button" class="btn btn-soft" data-add-cart="Wooden Fruit Box" data-price="257.35" data-img="assets/images/prod-fruit-box.jpg">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="dairy meat">
+              <div class="product-card__media" style="background:var(--pastel-mint);">
+                <img src="assets/images/hero-basket.jpg" alt="Gorgeous Rubber Watch stuffed Alaskan Salmon" loading="lazy">
+              </div>
+              <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+              <h3 class="product-card__title"><a href="shop.html">Gorgeous Rubber Watch stuffed Alaskan Salmon</a></h3>
+              <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+              <div class="product-card__footer">
+                <button type="button" class="btn btn-soft" data-add-cart="Organic Grocery Basket" data-price="257.35" data-img="assets/images/hero-basket.jpg">Add to Cart</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fresh Organic Product -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Fresh Organic Product</h2>
+        </div>
+
+        <div class="organic-layout">
+          <div class="horizontal-grid-2">
+            <article class="product-row-card">
+              <div class="product-row-card__media" style="background:var(--pastel-aqua);">
+                <img src="assets/images/prod-green-apple.jpg" alt="Fresh Green Apple" loading="lazy">
+              </div>
+              <div class="product-row-card__body">
+                <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                <h3 class="product-row-card__title"><a href="shop.html">Fresh Green Apple</a></h3>
+                <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                <button type="button" class="btn btn-soft btn-sm" data-add-cart="Fresh Green Apple" data-price="257.35" data-img="assets/images/prod-green-apple.jpg">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="product-row-card">
+              <div class="product-row-card__media" style="background:var(--pastel-mint);">
+                <img src="assets/images/hero-basket.jpg" alt="Gorgeous Rubber Watch" loading="lazy">
+              </div>
+              <div class="product-row-card__body">
+                <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                <h3 class="product-row-card__title"><a href="shop.html">Gorgeous Rubber Watch</a></h3>
+                <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                <button type="button" class="btn btn-primary btn-sm" data-add-cart="Gorgeous Rubber Watch Basket" data-price="257.35" data-img="assets/images/hero-basket.jpg">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="product-row-card">
+              <div class="product-row-card__media" style="background:var(--pastel-lime);">
+                <img src="assets/images/prod-cauliflower.jpg" alt="Natural Fresh Cauliflower" loading="lazy">
+              </div>
+              <div class="product-row-card__body">
+                <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                <h3 class="product-row-card__title"><a href="shop.html">Natural Fresh Cauliflower</a></h3>
+                <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                <button type="button" class="btn btn-soft btn-sm" data-add-cart="Natural Fresh Cauliflower" data-price="257.35" data-img="assets/images/prod-cauliflower.jpg">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="product-row-card">
+              <div class="product-row-card__media" style="background:var(--pastel-mint);">
+                <img src="assets/images/prod-blackberry.jpg" alt="Natural Fresh Balck Berry" loading="lazy">
+              </div>
+              <div class="product-row-card__body">
+                <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                <h3 class="product-row-card__title"><a href="shop.html">Natural Fresh Balck Berry</a></h3>
+                <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                <button type="button" class="btn btn-soft btn-sm" data-add-cart="Natural Fresh Balck Berry" data-price="257.35" data-img="assets/images/prod-blackberry.jpg">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="product-row-card">
+              <div class="product-row-card__media" style="background:var(--pastel-pink);">
+                <img src="assets/images/cat-meat.jpg" alt="Fresh Cow Meat" loading="lazy">
+              </div>
+              <div class="product-row-card__body">
+                <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                <h3 class="product-row-card__title"><a href="shop.html">Fresh Cow Meat</a></h3>
+                <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                <button type="button" class="btn btn-soft btn-sm" data-add-cart="Fresh Cow Meat" data-price="257.35" data-img="assets/images/cat-meat.jpg">Add to Cart</button>
+              </div>
+            </article>
+
+            <article class="product-row-card">
+              <div class="product-row-card__media" style="background:var(--pastel-aqua);">
+                <img src="assets/images/prod-green-apple.jpg" alt="Fresh Green Apple" loading="lazy">
+              </div>
+              <div class="product-row-card__body">
+                <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                <h3 class="product-row-card__title"><a href="shop.html">Fresh Green Apple</a></h3>
+                <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                <button type="button" class="btn btn-soft btn-sm" data-add-cart="Fresh Green Apple" data-price="257.35" data-img="assets/images/prod-green-apple.jpg">Add to Cart</button>
+              </div>
+            </article>
+          </div>
+
+          <article class="tall-banner tall-banner--mint">
+            <img src="assets/images/banner-fresh-bag.jpg" alt="Overflowing paper grocery bag with fresh fruits and vegetables" class="tall-banner__img" loading="lazy">
+            <div class="tall-banner__scrim" aria-hidden="true"></div>
+            <div class="tall-banner__content">
+              <h3>Fresh &amp; Natural<br>Organic Food.</h3>
+              <a href="shop.html" class="btn btn-primary btn-sm">Shop Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-width Mid Promo Banner -->
+    <section class="full-banner reveal">
+      <img src="assets/images/breadcrumb-left.png" alt="" class="full-banner__art full-banner__art--left" aria-hidden="true" loading="lazy">
+      <img src="assets/images/breadcrumb-right.png" alt="" class="full-banner__art full-banner__art--right" aria-hidden="true" loading="lazy">
+      <div class="container full-banner__inner">
+        <h2>Everyday Fresh &amp; Clean With<br>Our Products</h2>
+        <a href="shop.html" class="btn btn-primary">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- 3-Column Product Lists -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="triple-list-grid">
+          <!-- Column 1 -->
+          <div class="list-col">
+            <h2 class="list-col__title">Top selling Product</h2>
+            <div class="list-col__stack">
+              <article class="product-row-card">
+                <div class="product-row-card__media" style="background:var(--pastel-aqua);"><img src="assets/images/prod-green-apple.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer" loading="lazy"></div>
+                <div class="product-row-card__body">
+                  <h3 class="product-row-card__title"><a href="shop.html">Nestle Original Coffee-Mate Coffee Creamer</a></h3>
+                  <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                  <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                  <button type="button" class="btn btn-soft btn-sm" data-add-cart="Nestle Original Coffee-Mate Coffee Creamer" data-price="257.35" data-img="assets/images/prod-green-apple.jpg">Add to Cart</button>
+                </div>
+              </article>
+              <article class="product-row-card">
+                <div class="product-row-card__media" style="background:var(--pastel-lime);"><img src="assets/images/prod-cabbage.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer" loading="lazy"></div>
+                <div class="product-row-card__body">
+                  <h3 class="product-row-card__title"><a href="shop.html">Nestle Original Coffee-Mate Coffee Creamer</a></h3>
+                  <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                  <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                  <button type="button" class="btn btn-soft btn-sm" data-add-cart="Nestle Original Coffee-Mate Coffee Creamer" data-price="257.35" data-img="assets/images/prod-cabbage.jpg">Add to Cart</button>
+                </div>
+              </article>
+              <article class="product-row-card">
+                <div class="product-row-card__media" style="background:var(--pastel-pink);"><img src="assets/images/cat-meat.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer" loading="lazy"></div>
+                <div class="product-row-card__body">
+                  <h3 class="product-row-card__title"><a href="shop.html">Nestle Original Coffee-Mate Coffee Creamer</a></h3>
+                  <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                  <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                  <button type="button" class="btn btn-soft btn-sm" data-add-cart="Nestle Original Coffee-Mate Coffee Creamer" data-price="257.35" data-img="assets/images/cat-meat.jpg">Add to Cart</button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="list-col">
+            <h2 class="list-col__title">Trending Product</h2>
+            <div class="list-col__stack">
+              <article class="product-row-card">
+                <div class="product-row-card__media" style="background:var(--pastel-mint);"><img src="assets/images/hero-basket.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer" loading="lazy"></div>
+                <div class="product-row-card__body">
+                  <h3 class="product-row-card__title"><a href="shop.html">Nestle Original Coffee-Mate Coffee Creamer</a></h3>
+                  <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                  <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                  <button type="button" class="btn btn-primary btn-sm" data-add-cart="Nestle Original Coffee-Mate Coffee Creamer" data-price="257.35" data-img="assets/images/hero-basket.jpg">Add to Cart</button>
+                </div>
+              </article>
+              <article class="product-row-card">
+                <div class="product-row-card__media" style="background:var(--pastel-lime);"><img src="assets/images/prod-lime.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer" loading="lazy"></div>
+                <div class="product-row-card__body">
+                  <h3 class="product-row-card__title"><a href="shop.html">Nestle Original Coffee-Mate Coffee Creamer</a></h3>
+                  <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                  <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                  <button type="button" class="btn btn-soft btn-sm" data-add-cart="Nestle Original Coffee-Mate Coffee Creamer" data-price="257.35" data-img="assets/images/prod-lime.jpg">Add to Cart</button>
+                </div>
+              </article>
+              <article class="product-row-card">
+                <div class="product-row-card__media" style="background:var(--pastel-pink);"><img src="assets/images/prod-bell-pepper.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer" loading="lazy"></div>
+                <div class="product-row-card__body">
+                  <h3 class="product-row-card__title"><a href="shop.html">Nestle Original Coffee-Mate Coffee Creamer</a></h3>
+                  <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                  <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                  <button type="button" class="btn btn-soft btn-sm" data-add-cart="Nestle Original Coffee-Mate Coffee Creamer" data-price="257.35" data-img="assets/images/prod-bell-pepper.jpg">Add to Cart</button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="list-col">
+            <h2 class="list-col__title">Recent Product</h2>
+            <div class="list-col__stack">
+              <article class="product-row-card">
+                <div class="product-row-card__media" style="background:var(--pastel-mint);"><img src="assets/images/prod-blackberry.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer" loading="lazy"></div>
+                <div class="product-row-card__body">
+                  <h3 class="product-row-card__title"><a href="shop.html">Nestle Original Coffee-Mate Coffee Creamer</a></h3>
+                  <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                  <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                  <button type="button" class="btn btn-soft btn-sm" data-add-cart="Nestle Original Coffee-Mate Coffee Creamer" data-price="257.35" data-img="assets/images/prod-blackberry.jpg">Add to Cart</button>
+                </div>
+              </article>
+              <article class="product-row-card">
+                <div class="product-row-card__media" style="background:var(--pastel-pink);"><img src="assets/images/prod-strawberry.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer" loading="lazy"></div>
+                <div class="product-row-card__body">
+                  <h3 class="product-row-card__title"><a href="shop.html">Nestle Original Coffee-Mate Coffee Creamer</a></h3>
+                  <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                  <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                  <button type="button" class="btn btn-soft btn-sm" data-add-cart="Nestle Original Coffee-Mate Coffee Creamer" data-price="257.35" data-img="assets/images/prod-strawberry.jpg">Add to Cart</button>
+                </div>
+              </article>
+              <article class="product-row-card">
+                <div class="product-row-card__media" style="background:var(--pastel-orange);"><img src="assets/images/prod-orange.jpg" alt="Nestle Original Coffee-Mate Coffee Creamer" loading="lazy"></div>
+                <div class="product-row-card__body">
+                  <h3 class="product-row-card__title"><a href="shop.html">Nestle Original Coffee-Mate Coffee Creamer</a></h3>
+                  <div class="product-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>( 5 reviews )</span></div>
+                  <div class="product-price"><span class="product-price__old">$357.35</span><span class="product-price__new">$257.35</span></div>
+                  <button type="button" class="btn btn-soft btn-sm" data-add-cart="Nestle Original Coffee-Mate Coffee Creamer" data-price="257.35" data-img="assets/images/prod-orange.jpg">Add to Cart</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Banner -->
+    <section class="newsletter-section bg-pattern reveal">
+      <div class="container">
+        <div class="newsletter-banner">
+          <div>
+            <h2 class="newsletter-banner__title">Subscribe Our Newsletter</h2>
+            <form class="newsletter-form" data-validate-form data-success="Subscribed! Welcome to the EcoMarket newsletter." novalidate>
+              <div class="newsletter-form__group">
+                <label for="newsletter-email" class="visually-hidden">Enter your Email</label>
+                <input id="newsletter-email" type="email" class="newsletter-form__input" placeholder="Enter your Email" required autocomplete="email" data-error="newsletter-email-error">
+                <button type="submit" class="btn btn-primary newsletter-form__btn">Subscribe</button>
+              </div>
+              <span id="newsletter-email-error" class="newsletter-error">Enter a valid email address in the format you@example.com.</span>
+              <div class="form-feedback" role="status"></div>
+            </form>
+          </div>
+          <div class="newsletter-banner__visual">
+            <img src="assets/images/newsletter-delivery.png" alt="Smiling delivery man holding a box of fresh organic groceries" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer bg-pattern">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <span class="brand-logo__mark">Eco<span>Market</span></span>
+            <span class="brand-logo__tag">Organic Grocery Store</span>
+          </a>
+          <p class="footer-brand__desc">Awesome grocery store website template</p>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
+            <div>+8190-555-765-8967<br>+1-653-554-523</div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-regular fa-clock" aria-hidden="true"></i>
+            <div>Mon-Fri 09:00-18:00<br>(except public holidays)</div>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <div>25/2 Vokte Street Building<br>Melborn City</div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Product Catalog</h3>
+          <ul class="footer-links">
+            <li><a href="shop.html">Fruits</a></li>
+            <li><a href="shop.html">Salads</a></li>
+            <li><a href="shop.html">Fish &amp; Seafood</a></li>
+            <li><a href="shop.html">Fresh Meat</a></li>
+            <li><a href="shop.html">Health Products</a></li>
+            <li><a href="shop.html">Butter &amp; Eggs</a></li>
+            <li><a href="shop.html">Health Products</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Useful Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="shop.html">Featured Products</a></li>
+            <li><a href="index.html#best-deals">Offers</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="faq.html">Faq</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">My Account</h3>
+          <ul class="footer-links">
+            <li><a href="account.html">Sign In</a></li>
+            <li><a href="cart.html">View Cart</a></li>
+            <li><a href="wishlist.html">My Wishlist</a></li>
+            <li><a href="order-tracking.html">Track My Order</a></li>
+            <li><a href="contact.html">Help Ticket</a></li>
+            <li><a href="shipping.html">Shipping Details</a></li>
+            <li><a href="compare.html">Compare products</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-app-card">
+            <h4>Download App</h4>
+            <div class="store-badges">
+              <a href="pages.html" class="store-badge">
+                <i class="fa-brands fa-apple" aria-hidden="true"></i>
+                <span>Available on the<strong>App Store</strong></span>
+              </a>
+              <a href="pages.html" class="store-badge">
+                <i class="fa-brands fa-google-play" aria-hidden="true"></i>
+                <span>GET IT ON<strong>Google Play</strong></span>
+              </a>
+            </div>
+            <p class="footer-app-card__pay-title">Secured Payment Gateways</p>
+            <div class="payment-pills">
+              <span class="payment-pill payment-pill--visa">VISA</span>
+              <span class="payment-pill payment-pill--mc">MC</span>
+              <span class="payment-pill payment-pill--maestro">Maestro</span>
+              <span class="payment-pill payment-pill--amex">AMEX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    All Right Reserved. Designed and Developed by LabArtisan
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

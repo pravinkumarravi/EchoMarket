@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Single Page — EcoMarket Organic Grocery Store</title>
+  <meta name="description" content="Tips For Achieving Success In Your Business — read full article, related posts, author profile, and comments on EcoMarket.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700;900&family=Lobster+Two:ital,wght@0,700;1,700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <div class="top-bar__links">
+        <a href="about.html">About Us</a><span class="top-bar__sep" aria-hidden="true">|</span>
+        <a href="account.html">My Account</a><span class="top-bar__sep" aria-hidden="true">|</span>
+        <a href="wishlist.html">Wishlist</a><span class="top-bar__sep" aria-hidden="true">|</span>
+        <a href="order-tracking.html">Order Tracking</a>
+      </div>
+      <div class="top-bar__right">
+        <label for="lang-select" class="visually-hidden">Language</label>
+        <select id="lang-select" class="top-bar__lang" aria-label="Select Language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option></select>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <span>Need Help? Call Us: <a href="tel:+1800900">+ 1800 900</a></span>
+        <span class="top-bar__sep" aria-hidden="true">|</span>
+        <a href="faq.html">Faq</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header-main">
+    <div class="container header-main__inner">
+      <a href="index.html" class="brand-logo" aria-label="EcoMarket Home"><span class="brand-logo__mark">Eco<span>Market</span></span><span class="brand-logo__tag">Organic Grocery Store</span></a>
+      <form class="header-search" role="search" aria-label="Product search">
+        <label for="header-cat" class="visually-hidden">Category</label>
+        <select id="header-cat" class="header-search__select"><option value="all">All Categories</option><option value="fruits">Fruits &amp; Vegetable</option><option value="dairy">Dairy &amp; Eggs</option><option value="meat">Fresh Meat</option><option value="cookies">Biscuit &amp; Crackers</option><option value="bakery">Bakery Products</option><option value="seafood">Sea Food</option></select>
+        <label for="header-search-input" class="visually-hidden">Search for items</label>
+        <input id="header-search-input" type="search" class="header-search__input" placeholder="Search for items...">
+        <button type="submit" class="header-search__btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+      </form>
+      <div class="header-actions">
+        <a href="account.html" class="header-action"><span class="header-action__icon"><i class="fa-regular fa-user" aria-hidden="true"></i></span><span class="header-action__label">Sign In Or Register</span></a>
+        <a href="wishlist.html" class="header-action"><span class="header-action__icon"><i class="fa-regular fa-heart" aria-hidden="true"></i><span class="header-action__badge" data-wish-count>0</span></span><span class="header-action__label">Wishlist</span></a>
+        <button type="button" class="header-action" data-open-cart><span class="header-action__icon"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span class="header-action__badge" data-cart-count>0</span></span><span class="header-action__label">Cart</span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="header-nav" aria-label="Primary navigation">
+    <div class="container header-nav__inner">
+      <div class="browse-cats">
+        <button type="button" class="browse-cats__btn" aria-expanded="false" aria-controls="browse-cats-menu"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i><span>Browse All Categories</span><i class="fa-solid fa-chevron-down" aria-hidden="true" style="font-size:10px;"></i></button>
+        <div id="browse-cats-menu" class="browse-cats__menu">
+          <a href="shop.html"><i class="fa-solid fa-apple-whole"></i> Fruits &amp; Vegetable</a>
+          <a href="shop.html"><i class="fa-solid fa-cheese"></i> Dairy &amp; Eggs</a>
+          <a href="shop.html"><i class="fa-solid fa-drumstick-bite"></i> Fresh Meat</a>
+          <a href="shop.html"><i class="fa-solid fa-cookie-bite"></i> Biscuit &amp; Crackers</a>
+          <a href="shop.html"><i class="fa-solid fa-baby"></i> Baby &amp; Toddler</a>
+          <a href="shop.html"><i class="fa-solid fa-bread-slice"></i> Bakery Products</a>
+          <a href="shop.html"><i class="fa-solid fa-fish"></i> Sea Food</a>
+          <a href="shop.html"><i class="fa-solid fa-mug-hot"></i> Coffee &amp; Tea</a>
+        </div>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home <i class="fa-solid fa-chevron-down"></i></a></li>
+        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="shop.html" class="nav-link">Shop <i class="fa-solid fa-chevron-down"></i></a><ul class="nav-dropdown"><li><a href="shop.html">All Products</a></li><li><a href="product-detail.html">Product Detail</a></li><li><a href="cart.html">View Cart</a></li><li><a href="wishlist.html">My Wishlist</a></li><li><a href="order-completed.html">Order Completed</a></li></ul></li>
+        <li class="nav-item"><a href="pages.html" class="nav-link">Pages <i class="fa-solid fa-chevron-down"></i></a><ul class="nav-dropdown"><li><a href="account.html">My Account</a></li><li><a href="cart.html">View Cart</a></li><li><a href="wishlist.html">My Wishlist</a></li><li><a href="order-tracking.html">Order Tracking</a></li><li><a href="faq.html">Faq</a></li><li><a href="shipping.html">Shipping Details</a></li><li><a href="careers.html">Careers</a></li><li><a href="compare.html">Compare products</a></li></ul></li>
+        <li class="nav-item"><a href="blog.html" class="nav-link active" aria-current="page">Blog <i class="fa-solid fa-chevron-down"></i></a><ul class="nav-dropdown"><li><a href="blog.html">Blog Page</a></li><li><a href="blog-single.html">Blog Single Page</a></li></ul></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-hotline"><div class="nav-hotline__icon"><i class="fa-solid fa-headset"></i></div><div><span class="nav-hotline__label">Call Us</span><a href="tel:+6801838288389" class="nav-hotline__number">+(680) 183 8288 389</a></div></div>
+      <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-drawer-close></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-label="Mobile navigation">
+      <div class="mobile-drawer__head">
+        <a href="index.html" class="brand-logo"><span class="brand-logo__mark" style="font-size:24px;">Eco<span>Market</span></span><span class="brand-logo__tag">Organic Grocery Store</span></a>
+        <button type="button" class="drawer-close" data-drawer-close aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <nav class="mobile-nav-list"><a href="index.html">Home</a><a href="about.html">About</a><a href="shop.html">Shop</a><a href="pages.html">Pages</a><a href="blog.html" class="active">Blog</a><a href="blog-single.html" style="padding-left:20px;font-size:14px;">Blog Single Page</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="about-hero">
+      <img src="assets/images/breadcrumb-left.png" alt="" class="about-hero__art about-hero__art--left" aria-hidden="true">
+      <img src="assets/images/breadcrumb-right.png" alt="" class="about-hero__art about-hero__art--right" aria-hidden="true">
+      <div class="container about-hero__inner">
+        <h1>Blog Single Page</h1>
+        <nav class="breadcrumb" style="justify-content:center;" aria-label="Breadcrumb">
+          <a href="index.html">Home-</a>
+          <span>Blog Single Page</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="shop-ref-layout">
+          <!-- Left Article Column -->
+          <div>
+            <article class="blog-list-card" style="margin-bottom:24px;">
+              <div class="blog-list-card__media">
+                <img src="assets/images/blog-2.jpg" alt="Fresh organic salad bowl">
+                <span class="blog-date-badge"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 21 Oct, 2022</span>
+              </div>
+              <div class="blog-list-card__body">
+                <h2>Tips For Achieving Success In Your Business</h2>
+                <div class="blog-meta-line">
+                  <span><i class="fa-solid fa-user" aria-hidden="true"></i> Mitchell William</span>
+                  <span><i class="fa-regular fa-comment" aria-hidden="true"></i> Comments (3)</span>
+                </div>
+                <p style="margin-bottom:14px;">Many Small Companies Assign Employment And Lorem Ipsum Tohoreri Operation Executives Or Other Employees Who May Not Have The Specialized Training To Navigate These Operational Training Areas Creatively Correctly &amp; Compliance With State Regulations Are Company May Consultant Administrator, Training To Navigate These Operational Areas Creatively Correctly Comsy Is Our Company Is Your Strategic Finance Partner As Instead Of Finance.</p>
+                <p>There Are Full Service Engage Company Is To Provide Solution For Employees Needs Training Manage The Entire Finance Departme For Companies We Offertraining. Extensive Employee Solution For Employees Services Such Assistance! Our Company Is Your Strategic Finance Partner As Instead Of Finance.</p>
+
+                <blockquote class="bs-quote">
+                  <div class="bs-quote__icon" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></div>
+                  <p>Why Startups Company Confused About Decision Makings Distinctive Facilitatiesre Impactful Niche Markets For Covalent Niches.</p>
+                </blockquote>
+
+                <h3 style="font-size:19px;margin-bottom:10px;">Four Major Elements That We Offer:</h3>
+                <p>There Are Full Service Engage Company Is To Provide Solution For Employees Needs Training Manage The Entire Finance Departme For Companies We Offer Extensive Employee Services Such Assistance! Our Company Is Your Strategic Finance Partner As Instead Of Finance.</p>
+
+                <div class="bs-img-pair">
+                  <img src="assets/images/prod-green-apple.jpg" alt="Fresh green apples" loading="lazy">
+                  <img src="assets/images/hero-basket.jpg" alt="Fresh grocery basket" loading="lazy">
+                </div>
+
+                <h3 style="font-size:19px;margin-bottom:10px;">Setting The Mood With Incense</h3>
+                <p>There Are Full Service Engage Company Is To Provide Solution For Employees Needs Training Manage The Entire Finance Departme For Companies We Offer Extensive Employee Services Such Assistance! Our Company Is Your Strategic Finance Partner As Instead Of Finance.</p>
+
+                <div class="bs-tags-share">
+                  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;">
+                    <strong style="color:var(--color-heading);font-size:13.5px;">Tags :</strong>
+                    <a href="blog.html" class="tag-pill">Advices</a>
+                    <a href="blog.html" class="tag-pill">Business</a>
+                    <a href="blog.html" class="tag-pill">Strategy</a>
+                  </div>
+                  <div class="bs-social-circles">
+                    <a href="#" style="background:#3b5998;" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" style="background:#1da1f2;" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" style="background:#e4405f;" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" style="background:#0a66c2;" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Related Post -->
+            <div class="bs-panel">
+              <h3 class="bs-panel__title">Related Post</h3>
+              <div class="bs-related-grid">
+                <a href="blog-single.html" class="bs-related-item">
+                  <img src="assets/images/prod-green-apple.jpg" alt="Fresh green apples" loading="lazy">
+                  <div><h4>Many Desktop Publishing Page Editors Use.</h4><span>June 24, 2022</span></div>
+                </a>
+                <a href="blog-single.html" class="bs-related-item">
+                  <img src="assets/images/hero-basket.jpg" alt="Organic grocery basket" loading="lazy">
+                  <div><h4>Provide Advanced Solution Growin Your Online</h4><span>June 24, 2022</span></div>
+                </a>
+                <a href="blog-single.html" class="bs-related-item">
+                  <img src="assets/images/prod-dairy.jpg" alt="Organic eggs and dairy" loading="lazy">
+                  <div><h4>Solution Growin You Online Provide Advanced</h4><span>June 24, 2022</span></div>
+                </a>
+                <a href="blog-single.html" class="bs-related-item">
+                  <img src="assets/images/blog-1.jpg" alt="Organic salad bowl" loading="lazy">
+                  <div><h4>24 Reasons Of Consulting For Business Solution</h4><span>June 24, 2022</span></div>
+                </a>
+              </div>
+            </div>
+
+            <!-- Author/Post Editor -->
+            <div class="bs-panel">
+              <h3 class="bs-panel__title">Author/Post Editor</h3>
+              <div class="bs-author-box">
+                <img src="assets/images/team-2.jpg" alt="William Watson" loading="lazy">
+                <div style="flex:1;min-width:200px;">
+                  <h4 style="font-size:18px;">William Watson</h4>
+                  <span style="display:block;font-size:12.5px;color:var(--color-muted);margin-bottom:8px;">Senior Advisor</span>
+                  <p style="font-size:13.5px;margin-bottom:10px;">Sedut Perspiciatis Unde Omnis Iste Natus Error Sitlei Voluptatem Accusantium Doloremque Laudantium Totam Rem Aperiam Eaque Ipsa Quae Ab illo Inventore Awesome Advisor Veritatis.</p>
+                  <div style="display:flex;gap:12px;font-size:13px;color:var(--color-muted);">
+                    <a href="#" aria-label="RSS"><i class="fa-solid fa-rss"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 03 Comments -->
+            <div class="bs-panel">
+              <h3 class="bs-panel__title">03 Comments</h3>
+              <div class="bs-comment-item">
+                <img src="assets/images/team-2.jpg" alt="William Watson" loading="lazy">
+                <div style="flex:1;">
+                  <div class="bs-comment-head">
+                    <div><h4>William Watson</h4><small>24 March 2022 , At 02:00 Pm</small></div>
+                    <a href="#leave-comment" class="btn btn-primary btn-sm">Reply</a>
+                  </div>
+                  <p style="font-size:13.5px;">Sedut Perspiciatis Unde Omnis Iste Natus Error Sitlei Voluptatem Accusantium Doloremque Laudantium Totam Rem Aperiam Eaque</p>
+                </div>
+              </div>
+              <div class="bs-comment-item bs-comment-item--reply">
+                <img src="assets/images/team-3.jpg" alt="William Watson" loading="lazy">
+                <div style="flex:1;">
+                  <div class="bs-comment-head">
+                    <div><h4>William Watson</h4><small>24 March 2022 , At 02:00 Pm</small></div>
+                    <a href="#leave-comment" class="btn btn-primary btn-sm">Reply</a>
+                  </div>
+                  <p style="font-size:13.5px;">Sedut Perspiciatis Unde Omnis Iste Natus Error Sitlei Voluptatem Accusantium Doloremque Laudantium Totam Rem Aperiam Eaque</p>
+                </div>
+              </div>
+              <div class="bs-comment-item">
+                <img src="assets/images/team-4.jpg" alt="William Watson" loading="lazy">
+                <div style="flex:1;">
+                  <div class="bs-comment-head">
+                    <div><h4>William Watson</h4><small>24 March 2022 , At 02:00 Pm</small></div>
+                    <a href="#leave-comment" class="btn btn-primary btn-sm">Reply</a>
+                  </div>
+                  <p style="font-size:13.5px;">Sedut Perspiciatis Unde Omnis Iste Natus Error Sitlei Voluptatem Accusantium Doloremque Laudantium Totam Rem Aperiam Eaque</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Leave A Comment -->
+            <div id="leave-comment" class="bs-panel">
+              <h3 class="bs-panel__title">Leave A Comment</h3>
+              <form data-validate-form data-success="Thank you! Your comment has been posted for review." novalidate>
+                <div class="bs-form-grid-2">
+                  <div class="field">
+                    <label for="c-name" class="visually-hidden">Your Name</label>
+                    <input id="c-name" type="text" class="form-control" required placeholder="Your Name" data-error="c-name-err">
+                    <div id="c-name-err" class="error-msg"><span role="img" aria-label="Error">!</span> Please enter your name.</div>
+                  </div>
+                  <div class="field">
+                    <label for="c-email" class="visually-hidden">Your Email</label>
+                    <input id="c-email" type="email" class="form-control" required placeholder="Your Email" data-error="c-email-err">
+                    <div id="c-email-err" class="error-msg"><span role="img" aria-label="Error">!</span> Enter a valid email address.</div>
+                  </div>
+                  <div class="field">
+                    <label for="c-phone" class="visually-hidden">Phone Number</label>
+                    <input id="c-phone" type="tel" class="form-control" placeholder="Phone Number">
+                  </div>
+                  <div class="field">
+                    <label for="c-subject" class="visually-hidden">Subject</label>
+                    <input id="c-subject" type="text" class="form-control" placeholder="Subject">
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="c-msg" class="visually-hidden">Enter Your Message</label>
+                  <textarea id="c-msg" rows="5" class="form-control" required minlength="10" placeholder="Enter Your Message" data-error="c-msg-err"></textarea>
+                  <div id="c-msg-err" class="error-msg"><span role="img" aria-label="Error">!</span> Please enter at least 10 characters.</div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg">Post Comments</button>
+                <div class="form-feedback" role="status"></div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Right Sidebar -->
+          <aside class="shop-sidebar-ref" aria-label="Blog sidebar">
+            <form class="shop-widget-search" role="search">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <label for="blog-single-search" class="visually-hidden">Search here</label>
+              <input id="blog-single-search" type="search" placeholder="Search here..........">
+            </form>
+
+            <div class="shop-widget">
+              <h3>Category</h3>
+              <ul class="shop-cat-ref">
+                <li><button type="button"><span>Milks &amp; Dairies</span><span>(20)</span></button></li>
+                <li><button type="button"><span>Pet Foods</span><span>(15)</span></button></li>
+                <li><button type="button"><span>Baking Material</span><span>(09)</span></button></li>
+                <li><button type="button"><span>Fresh Fruit</span><span>(12)</span></button></li>
+                <li><button type="button"><span>Vegetable</span><span>(22)</span></button></li>
+                <li><button type="button"><span>Baking Material</span><span>(30)</span></button></li>
+                <li><button type="button"><span>Milks &amp; Dairies</span><span>(15)</span></button></li>
+              </ul>
+            </div>
+
+            <div class="shop-widget">
+              <h3>Trending Now</h3>
+              <div class="new-prod-list">
+                <a href="product-detail.html" class="new-prod-item">
+                  <img src="assets/images/prod-baby-milk.jpg" alt="Baby Milk Powder" class="new-prod-item__img" loading="lazy">
+                  <div><h4>Baby Milk Powder</h4><div class="product-rating" style="margin:0;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><span class="new-prod-item__price">$357.35</span></div>
+                </a>
+                <a href="product-detail.html" class="new-prod-item">
+                  <img src="assets/images/prod-watermelon.jpg" alt="Baby Milk Powder" class="new-prod-item__img" loading="lazy">
+                  <div><h4>Baby Milk Powder</h4><div class="product-rating" style="margin:0;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><span class="new-prod-item__price">$357.35</span></div>
+                </a>
+                <a href="product-detail.html" class="new-prod-item">
+                  <img src="assets/images/prod-biscuit.jpg" alt="Baby Milk Powder" class="new-prod-item__img" loading="lazy">
+                  <div><h4>Baby Milk Powder</h4><div class="product-rating" style="margin:0;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><span class="new-prod-item__price">$357.35</span></div>
+                </a>
+                <a href="product-detail.html" class="new-prod-item">
+                  <img src="assets/images/prod-lettuce.jpg" alt="Baby Milk Powder" class="new-prod-item__img" loading="lazy">
+                  <div><h4>Baby Milk Powder</h4><div class="product-rating" style="margin:0;"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><span class="new-prod-item__price">$357.35</span></div>
+                </a>
+              </div>
+            </div>
+
+            <div class="shop-widget">
+              <h3>Popular Tag</h3>
+              <div class="tag-cloud">
+                <a href="blog.html" class="tag-pill">Fruits</a>
+                <a href="blog.html" class="tag-pill">Salad</a>
+                <a href="blog.html" class="tag-pill">Broccoli</a>
+                <a href="blog.html" class="tag-pill">Cabbage</a>
+                <a href="blog.html" class="tag-pill">Appetizer</a>
+                <a href="blog.html" class="tag-pill">Smoothie</a>
+                <a href="blog.html" class="tag-pill">Milk Powder</a>
+              </div>
+            </div>
+
+            <div class="shop-sidebar-banner">
+              <img src="assets/images/prod-green-apple.jpg" alt="Fresh organic green apples" loading="lazy">
+              <a href="shop.html" class="btn btn-primary btn-sm">Shop Now</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section bg-pattern reveal">
+      <div class="container">
+        <div class="newsletter-banner">
+          <div>
+            <h2 class="newsletter-banner__title">Subscribe Our Newsletter</h2>
+            <form class="newsletter-form" data-validate-form data-success="Subscribed! Welcome to the EcoMarket newsletter." novalidate>
+              <div class="newsletter-form__group">
+                <label for="newsletter-email" class="visually-hidden">Enter your Email</label>
+                <input id="newsletter-email" type="email" class="newsletter-form__input" placeholder="Enter your Email" required autocomplete="email" data-error="newsletter-email-error">
+                <button type="submit" class="btn btn-primary newsletter-form__btn">Subscribe</button>
+              </div>
+              <span id="newsletter-email-error" class="newsletter-error">Enter a valid email address in the format you@example.com.</span>
+              <div class="form-feedback" role="status"></div>
+            </form>
+          </div>
+          <div class="newsletter-banner__visual">
+            <img src="assets/images/newsletter-delivery.png" alt="Smiling delivery man holding a box of fresh organic groceries" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer bg-pattern">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo"><span class="brand-logo__mark">Eco<span>Market</span></span><span class="brand-logo__tag">Organic Grocery Store</span></a>
+          <p class="footer-brand__desc">Awesome grocery store website template</p>
+          <div class="footer-contact-item"><i class="fa-solid fa-phone-volume"></i><div>88130-589-745-6987<br>+1655-456-523</div></div>
+          <div class="footer-contact-item"><i class="fa-regular fa-clock"></i><div>Mon-Fri 09:00-18:00<br>(except public holidays)</div></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><div>25/2 Vokte Street Building<br>Melborn City</div></div>
+        </div>
+        <div><h3 class="footer-col__title">Product Catalog</h3><ul class="footer-links"><li><a href="shop.html">Fruits</a></li><li><a href="shop.html">Salads</a></li><li><a href="shop.html">Fish &amp; Seafood</a></li><li><a href="shop.html">Fresh Meat</a></li><li><a href="shop.html">Health Products</a></li><li><a href="shop.html">Butter &amp; Eggs</a></li><li><a href="shop.html">Health Products</a></li></ul></div>
+        <div><h3 class="footer-col__title">Useful Links</h3><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="shop.html">Featured Products</a></li><li><a href="index.html#best-deals">Offers</a></li><li><a href="blog.html">Blog</a></li><li><a href="faq.html">Faq</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+        <div><h3 class="footer-col__title">My Account</h3><ul class="footer-links"><li><a href="account.html">Sign In</a></li><li><a href="cart.html">View Cart</a></li><li><a href="wishlist.html">My Wishlist</a></li><li><a href="order-tracking.html">Track My Order</a></li><li><a href="contact.html">Help Ticket</a></li><li><a href="shipping.html">Shipping Details</a></li><li><a href="compare.html">Compare products</a></li></ul></div>
+        <div><div class="footer-app-card"><h4>Download App</h4><div class="store-badges"><a href="pages.html" class="store-badge"><i class="fa-brands fa-apple"></i><span>Available on the<strong>App Store</strong></span></a><a href="pages.html" class="store-badge"><i class="fa-brands fa-google-play"></i><span>GET IT ON<strong>Google Play</strong></span></a></div><p class="footer-app-card__pay-title">Secured Payment Gateways</p><div class="payment-pills"><span class="payment-pill payment-pill--visa">VISA</span><span class="payment-pill payment-pill--mc">MC</span><span class="payment-pill payment-pill--maestro">Maestro</span><span class="payment-pill payment-pill--amex">AMEX</span></div></div></div>
+      </div>
+    </div>
+  </footer>
+  <div class="footer-bottom">All Right Reserved. Designed and Developed by LabArtisan</div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
